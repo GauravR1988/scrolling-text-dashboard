@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrolling CO₂ Emissions Info</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+    .scrolling-text-container {
+      width: 100%;
+      height: 60px;
+      overflow: hidden;
+      background-color: #1a1a1a;
+      display: flex;
+      align-items: center;
+    }
+    .scrolling-text {
+      white-space: nowrap;
+      display: inline-block;
+      padding-left: 100%;
+      color: #ffffff;
+      font-size: 16px;
+      animation: scroll-left 20s linear infinite;
+    }
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scrolling-text-container">
+    <div class="scrolling-text">
+      🔹 Big Picture: 📦 53% of delivery emissions = last mile | 🌱 EV fleets cut up to 59% | 
+      🔹 Traffic Impact: 🚦 1 hr traffic → 2 kg CO₂ wasted | ⚡ EVs = zero tailpipe idling | 
+      🔹 Vehicle Type: 🚚 Diesel vans = 3.6× CO₂ vs scooters | 🛵 1 van → 5 e-scooters = 40% cut | 
+      🔹 Weather Impact: 🌧️ Rain ↑ emissions by 25% | 🔋 EVs regenerate braking energy | 
+      🔹 EV Adoption: 🌍 100 vans → EVs = 15,000 trees saved | ✨ 30% EV fleets → 1/3rd cut
+    </div>
+  </div>
+</body>
+</html>
